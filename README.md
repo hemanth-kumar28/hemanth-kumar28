@@ -4,7 +4,7 @@
 
 **Applied Machine Learning · Information Retrieval · Backend Architecture · Systems Programming**
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hemanth-kumar28) [![Repositories](https://img.shields.io/badge/Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hemanth-kumar28?tab=repositories) [![Website](https://img.shields.io/badge/Website-7C3AED?style=for-the-badge)](https://github.com/hemanth-kumar28/hemanth-kumar28.github.io)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hemanth-kumar28) [![Repositories](https://img.shields.io/badge/Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hemanth-kumar28?tab=repositories) [![Website](https://img.shields.io/badge/Website-7C3AED?style=for-the-badge)](https://the-portfolio-of-hemanth-kumar-k.pages.dev/)
 
 </div>
 
