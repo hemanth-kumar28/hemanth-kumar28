@@ -1,15 +1,12 @@
 <div align="center">
 
-# Hemanth Kumar K
-
-**Integrated M.Tech. Software Engineering student at VIT Chennai**
+# ![Hemanth Kumar K](https://capsule-render.vercel.app/api?type=rect&color=0:0B1633,48:1D4ED8,100:7C3AED&height=180&section=header&text=Hemanth%20Kumar%20K&fontSize=54&fontColor=FFFFFF&fontAlignY=43&desc=Applied%20AI%20%7C%20Backend%20Architecture%20%7C%20Native%20Systems&descSize=17&descAlignY=70)
 
 I build Python APIs, offline computer vision tools, and local document search.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://the-portfolio-of-hemanth-kumar-k.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1556A0?style=for-the-badge)](https://www.linkedin.com/in/profile-of-hemanth-kumar/)
 [![Public GitHub repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fhemanth-kumar28&query=%24.public_repos&label=Public%20repos&style=for-the-badge&logo=github&logoColor=white&color=1D4ED8)](https://github.com/hemanth-kumar28?tab=repositories)
-[![GitHub followers](https://img.shields.io/github/followers/hemanth-kumar28?style=for-the-badge&label=Followers&color=0E6664&logo=github&logoColor=white)](https://github.com/hemanth-kumar28?tab=followers)
 
 </div>
 
@@ -23,7 +20,6 @@ An offline station that checks the item class, printed asset ID, and mapped bay 
 ![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-075A78?style=flat-square&logo=onnx&logoColor=white)
 ![Tesseract OCR](https://img.shields.io/badge/Tesseract%20OCR-9F1239?style=flat-square)
 ![SQLite](https://img.shields.io/badge/SQLite-165D8D?style=flat-square&logo=sqlite&logoColor=white)
-[![Generated replay evidence](https://img.shields.io/badge/Replay%20evidence-0E6664?style=flat-square)](https://the-portfolio-of-hemanth-kumar-k.pages.dev/proofs/returnbench-replay-v1.json)
 
 ### [AuthService](https://the-portfolio-of-hemanth-kumar-k.pages.dev/authservice)
 
@@ -42,7 +38,6 @@ A FastAPI service that serves a credit-default model trained on generated labels
 ![Redis](https://img.shields.io/badge/Redis-B42318?style=flat-square&logo=redis&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-A24316?style=flat-square&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-844008?style=flat-square&logo=grafana&logoColor=white)
-[![Recorded prediction and cache trace](https://img.shields.io/badge/Prediction%20trace-5941A9?style=flat-square)](https://the-portfolio-of-hemanth-kumar-k.pages.dev/proofs/credit-risk-trace-v1.json)
 
 ### [Local Semantic PDF Search](https://the-portfolio-of-hemanth-kumar-k.pages.dev/local-pdf-search)
 
@@ -52,15 +47,13 @@ A local retrieval pipeline that extracts text from PDFs, embeds passages with Mi
 ![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-5147A6?style=flat-square)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-096B65?style=flat-square)
 ![AMD ROCm](https://img.shields.io/badge/AMD%20ROCm-991B1B?style=flat-square&logo=amd&logoColor=white)
-[![Recorded PDF retrieval results](https://img.shields.io/badge/Retrieval%20results-1D4ED8?style=flat-square)](https://the-portfolio-of-hemanth-kumar-k.pages.dev/proofs/pdf-search-results-v1.json)
 
-### [CursorMove](https://the-portfolio-of-hemanth-kumar-k.pages.dev/cursormove)
+### CursorMove
 
 A Windows utility for moving and clicking the pointer from the keyboard, with configurable hotkeys, smooth acceleration, and system tray controls. [Source code](https://github.com/hemanth-kumar28/cursormove)
 
 ![C++14](https://img.shields.io/badge/C%2B%2B14-09568A?style=flat-square&logo=cplusplus&logoColor=white)
 ![Win32 API](https://img.shields.io/badge/Win32%20API-224D70?style=flat-square)
-[![Recorded CursorMove motion trace](https://img.shields.io/badge/Motion%20trace-7E22CE?style=flat-square)](https://the-portfolio-of-hemanth-kumar-k.pages.dev/proofs/cursormove-trace-v1.json)
 
 ## Languages and tools
 
