@@ -1,6 +1,6 @@
 <div align="center">
 
-# ![Hemanth Kumar K. Python APIs, offline vision, and local PDF search.](assets/profile-vibrant.svg)
+# ![Hemanth Kumar K. Software engineering.](assets/profile-name-banner.svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-C12743?style=for-the-badge&logo=cloudflarepages&logoColor=FFF8EC)](https://the-portfolio-of-hemanth-kumar-k.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-206D46?style=for-the-badge)](https://www.linkedin.com/in/profile-of-hemanth-kumar/)
