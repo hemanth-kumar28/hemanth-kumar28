@@ -32,9 +32,9 @@ A FastAPI service that serves a versioned credit-default model trained on genera
 ![Prometheus](https://img.shields.io/badge/Prometheus-8F412B?style=flat-square&logo=prometheus&logoColor=FFF4E2)
 ![Grafana](https://img.shields.io/badge/Grafana-685232?style=flat-square&logo=grafana&logoColor=FFF4E2)
 
-### CursorMove
+### [CursorMove](https://github.com/hemanth-kumar28/cursormove)
 
-A Windows utility that lets you move and click the pointer from the keyboard, with adjustable acceleration, configurable hotkeys, and system tray controls. [Source code](https://github.com/hemanth-kumar28/cursormove)
+A Windows utility that lets you move and click the pointer from the keyboard, with adjustable acceleration, configurable hotkeys, and system tray controls.
 
 ![C++14](https://img.shields.io/badge/C%2B%2B14-536133?style=flat-square&logo=cplusplus&logoColor=FFF4E2)
 ![Win32 API](https://img.shields.io/badge/Win32%20API-6D4936?style=flat-square)
