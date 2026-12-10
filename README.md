@@ -21,10 +21,6 @@ An offline kit-return station that checks the item class, printed asset ID, and 
 ![Tesseract OCR](https://img.shields.io/badge/Tesseract%20OCR-88581E?style=flat-square)
 ![SQLite](https://img.shields.io/badge/SQLite-536133?style=flat-square&logo=sqlite&logoColor=FFF4E2)
 
-A single asset ID changes the verdict in these two generated replays.
-
-![ReturnBench replay verdicts. Clean return completes with both bays verified. A wrong label goes to review because the mouse ID is unlisted.](assets/returnbench-replay-verdicts.svg)
-
 <details>
 <summary>Follow a frame through the inspection</summary>
 
