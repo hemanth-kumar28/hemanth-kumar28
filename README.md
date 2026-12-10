@@ -1,14 +1,11 @@
 <div align="center">
 
-# ![Hemanth Kumar K](assets/profile-banner.svg)
-
-**Python backends, offline computer vision, and local document search.**
+# ![Hemanth Kumar K. Python APIs, offline vision, and local PDF search.](assets/profile-banner.svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-A23F2E?style=for-the-badge&logo=cloudflarepages&logoColor=FFF4E2)](https://the-portfolio-of-hemanth-kumar-k.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-536133?style=for-the-badge)](https://www.linkedin.com/in/profile-of-hemanth-kumar/)
 [![Public GitHub repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fhemanth-kumar28&query=%24.public_repos&label=Public%20repos&style=for-the-badge&logo=github&logoColor=FFF4E2&color=88581E)](https://github.com/hemanth-kumar28?tab=repositories)
-
-[Selected projects](#selected-projects) &nbsp;·&nbsp; [Languages and tools](#languages-and-tools)
+&nbsp; [Selected projects](#selected-projects) &nbsp;·&nbsp; [Languages and tools](#languages-and-tools)
 
 </div>
 
