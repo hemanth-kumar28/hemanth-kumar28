@@ -8,32 +8,9 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-536133?style=for-the-badge)](https://www.linkedin.com/in/profile-of-hemanth-kumar/)
 [![Public GitHub repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fhemanth-kumar28&query=%24.public_repos&label=Public%20repos&style=for-the-badge&logo=github&logoColor=FFF4E2&color=88581E)](https://github.com/hemanth-kumar28?tab=repositories)
 
-[ReturnBench](#returnbench) &nbsp;·&nbsp; [Selected projects](#selected-projects) &nbsp;·&nbsp; [Languages and tools](#languages-and-tools)
+[Selected projects](#selected-projects) &nbsp;·&nbsp; [Languages and tools](#languages-and-tools)
 
 </div>
-
-## [ReturnBench](https://the-portfolio-of-hemanth-kumar-k.pages.dev/returnbench)
-
-An offline kit-return station that checks the item class, printed asset ID, and mapped bay before committing an inspection receipt to SQLite.
-
-![OpenCV](https://img.shields.io/badge/OpenCV-773E4B?style=flat-square&logo=opencv&logoColor=FFF4E2)
-![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-A23F2E?style=flat-square&logo=onnx&logoColor=FFF4E2)
-![Tesseract OCR](https://img.shields.io/badge/Tesseract%20OCR-88581E?style=flat-square)
-![SQLite](https://img.shields.io/badge/SQLite-536133?style=flat-square&logo=sqlite&logoColor=FFF4E2)
-
-<details>
-<summary>Follow a frame through the inspection</summary>
-
-~~~mermaid
-flowchart LR
-    frame["Camera frame"] --> evidence["Item class, printed ID, and bay"]
-    evidence --> visit["Check two observations in one visit"]
-    visit --> receipt["SQLite audit receipt"]
-~~~
-
-Each OCR result carries its source frame and visit. The inspection checks both before accepting evidence, so a result arriving after a bay switch or sign-off cannot change the receipt.
-
-</details>
 
 ## Selected projects
 
@@ -55,6 +32,13 @@ A FastAPI service that serves a versioned credit-default model trained on genera
 ![Prometheus](https://img.shields.io/badge/Prometheus-8F412B?style=flat-square&logo=prometheus&logoColor=FFF4E2)
 ![Grafana](https://img.shields.io/badge/Grafana-685232?style=flat-square&logo=grafana&logoColor=FFF4E2)
 
+### CursorMove
+
+A Windows utility that lets you move and click the pointer from the keyboard, with adjustable acceleration, configurable hotkeys, and system tray controls. [Source code](https://github.com/hemanth-kumar28/cursormove)
+
+![C++14](https://img.shields.io/badge/C%2B%2B14-536133?style=flat-square&logo=cplusplus&logoColor=FFF4E2)
+![Win32 API](https://img.shields.io/badge/Win32%20API-6D4936?style=flat-square)
+
 ### [Local Semantic PDF Search](https://the-portfolio-of-hemanth-kumar-k.pages.dev/local-pdf-search)
 
 Searches PDF passages by meaning using local MiniLM embeddings and cosine ranking in ChromaDB. The embedding code supports AMD ROCm and a CPU fallback. [Source code](https://github.com/hemanth-kumar28/Local-RAG-PDF-Search-on-AMD-iGPU-ROCm-)
@@ -64,12 +48,14 @@ Searches PDF passages by meaning using local MiniLM embeddings and cosine rankin
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-536133?style=flat-square)
 ![AMD ROCm](https://img.shields.io/badge/AMD%20ROCm-8F412B?style=flat-square&logo=amd&logoColor=FFF4E2)
 
-### CursorMove
+### [ReturnBench](https://the-portfolio-of-hemanth-kumar-k.pages.dev/returnbench)
 
-A Windows utility that lets you move and click the pointer from the keyboard, with adjustable acceleration, configurable hotkeys, and system tray controls. [Source code](https://github.com/hemanth-kumar28/cursormove)
+An offline kit-return station that checks the item class, printed asset ID, and mapped bay before committing an inspection receipt to SQLite.
 
-![C++14](https://img.shields.io/badge/C%2B%2B14-536133?style=flat-square&logo=cplusplus&logoColor=FFF4E2)
-![Win32 API](https://img.shields.io/badge/Win32%20API-6D4936?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-773E4B?style=flat-square&logo=opencv&logoColor=FFF4E2)
+![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-A23F2E?style=flat-square&logo=onnx&logoColor=FFF4E2)
+![Tesseract OCR](https://img.shields.io/badge/Tesseract%20OCR-88581E?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-536133?style=flat-square&logo=sqlite&logoColor=FFF4E2)
 
 ## Languages and tools
 
