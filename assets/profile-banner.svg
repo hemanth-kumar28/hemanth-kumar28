@@ -3,6 +3,20 @@
   <desc id="description">Warm paper banner with rust, ochre, and olive linework. Focus areas are Python APIs, offline vision, and local PDF search.</desc>
   <defs>
     <clipPath id="paper-edge"><rect x="1" y="1" width="1198" height="282" rx="20"/></clipPath>
+    <style>
+      .signal { opacity: 0; }
+      @media (prefers-reduced-motion: no-preference) {
+        .signal { animation: trace 14s linear infinite; }
+        .signal-ochre { animation-delay: 1.4s; }
+        .signal-olive { animation-delay: 2.8s; }
+      }
+      @keyframes trace {
+        0% { stroke-dashoffset: 0; opacity: 0; }
+        8% { opacity: .86; }
+        58% { opacity: .86; }
+        66%, 100% { stroke-dashoffset: -102; opacity: 0; }
+      }
+    </style>
   </defs>
   <g clip-path="url(#paper-edge)">
     <rect width="1200" height="284" fill="#F4EBD7"/>
@@ -11,6 +25,11 @@
       <path d="M690 -34C767 45 809 34 889 34H1222" stroke="#C38C38" stroke-width="10"/>
       <path d="M730 -31C809 52 845 52 926 52H1222" stroke="#666E42" stroke-width="12"/>
       <path d="M775 -34C847 66 888 69 964 69H1222" stroke="#7B404A" stroke-width="8"/>
+    </g>
+    <g fill="none" stroke="#F7D9A3" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 115">
+      <path class="signal" pathLength="100" d="M645 -35C712 27 752 16 842 16H1222"/>
+      <path class="signal signal-ochre" pathLength="100" d="M690 -34C767 45 809 34 889 34H1222"/>
+      <path class="signal signal-olive" pathLength="100" d="M730 -31C809 52 845 52 926 52H1222"/>
     </g>
     <path d="M72 58H446" stroke="#D9C8A8" stroke-width="2"/>
     <circle cx="72" cy="58" r="5" fill="#AF4935"/>
