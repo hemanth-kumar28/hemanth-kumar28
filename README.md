@@ -1,6 +1,6 @@
 <div align="center">
 
-# ![Hemanth Kumar K. Python APIs, offline vision, and local PDF search.](assets/profile-banner.svg)
+# ![Hemanth Kumar K. Python APIs, offline vision, and local PDF search.](assets/profile-header.svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-A23F2E?style=for-the-badge&logo=cloudflarepages&logoColor=FFF4E2)](https://the-portfolio-of-hemanth-kumar-k.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-536133?style=for-the-badge)](https://www.linkedin.com/in/profile-of-hemanth-kumar/)
